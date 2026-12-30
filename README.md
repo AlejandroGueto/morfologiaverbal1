@@ -1,11 +1,11 @@
 # Morfología verbal I
 
-Este repositorio solo contiene esta guía. El material interactivo de morfología verbal griega se encuentra en **KAIROS · El tiempo del verbo**.
+[Abre KAIROS en el navegador](https://alejandrogueto.github.io/kairos-Laboratorio-del-verbo-griego/) para consultar los paradigmas completos y practicar individualmente o en equipos, sin instalar un teclado griego.
 
-## Para el alumnado
+## Antes de jugar
 
-[Abre KAIROS en el navegador](https://alejandrogueto.github.io/kairos-Laboratorio-del-verbo-griego/). Puedes consultar los paradigmas del indicativo y practicar con juegos por equipos sin instalar un teclado griego.
+La [ficha de inicio](./index.html) incluye cinco tiempos del indicativo de λύω, una frase para resolver la ambigüedad de ἔλυον y seis preguntas con soluciones razonadas. Descarga el archivo y ábrelo en un navegador para utilizar la parte interactiva.
 
 ## Para el profesorado
 
-El [repositorio de KAIROS](https://github.com/AlejandroGueto/kairos-Laboratorio-del-verbo-griego) contiene el código y los recursos. Para compartir la versión actualizada con el alumnado, utiliza el enlace al laboratorio de arriba.
+La guía permite imprimir el cuestionario con el solucionario en una página aparte. Los resultados del repaso se conservan en el navegador. El laboratorio completo se mantiene en el [repositorio de KAIROS](https://github.com/AlejandroGueto/kairos-Laboratorio-del-verbo-griego).
